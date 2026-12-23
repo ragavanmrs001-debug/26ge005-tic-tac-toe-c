@@ -1,0 +1,12 @@
+# Compiled binaries and build artifacts
+tictactoe
+test_runner
+*.o
+*.exe
+*.out
+build/
+
+# Local agent skills and course handout/report files
+.agents/
+*.pdf
+*.docx
