@@ -70,11 +70,11 @@ make test
 ## Team Members
 
 > **Team Number:** `[Team no.]`  
-> **Department:** `[Department Name]`  
+> **Department:** `ARTIFICIAL INTELLIGENCE AND DATA SCIENCE`  
 > **Course Faculty:** `[Faculty name]`
 
 | No. | Name of the Student | Register Number | Contribution |
 | :-: | :--- | :--- | :--- |
-| 1 | `[Student name 1]` | `[Register no.]` | Board setup, display, and main menu |
-| 2 | `[Student name 2]` | `[Register no.]` | Move check, winner check, and computer move |
-| 3 | `[Student name 3]` | `[Register no.]` | Testing, screenshots, report, and GitHub |
+| 1 | `RAGAVAN R` | `[Register no.]` | Board setup, display, and main menu |
+| 2 | `RAJAVARMA J` | `[Register no.]` | Move check, winner check, and computer move |
+| 3 | `[Student name 3]` | `293` | Testing, screenshots, report, and GitHub |
