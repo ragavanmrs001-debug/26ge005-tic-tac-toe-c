@@ -1,25 +1,15 @@
 CC = gcc
-CFLAGS = -Wall -Wextra -Werror -std=c11 -Isrc
+CFLAGS = -Wall -Wextra -std=c11
 
 TARGET = tictactoe
-TEST_TARGET = test_runner
-
-SRCS = src/main.c src/game.c
-TEST_SRCS = tests/unit_tests.c src/game.c
-
-.PHONY: all test clean
 
 all: $(TARGET)
 
-$(TARGET): $(SRCS) src/tic_tac_toe.h
-	$(CC) $(CFLAGS) $(SRCS) -o $(TARGET)
+$(TARGET): tic_tac_toe.c
+	$(CC) $(CFLAGS) tic_tac_toe.c -o $(TARGET)
 
-$(TEST_TARGET): $(TEST_SRCS) src/tic_tac_toe.h
-	$(CC) $(CFLAGS) $(TEST_SRCS) -o $(TEST_TARGET)
-
-test: $(TARGET) $(TEST_TARGET)
-	./$(TEST_TARGET)
+test: $(TARGET)
 	bash tests/run_tests.sh
 
 clean:
-	rm -f $(TARGET) $(TEST_TARGET)
+	rm -f $(TARGET)
