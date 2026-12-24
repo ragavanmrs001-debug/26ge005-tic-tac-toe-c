@@ -69,9 +69,8 @@ make test
 
 ## Team Members
 
-> **Team Number:** `[Team no.]`  
 > **Department:** ARTIFICIAL INTELLIGENCE AND DATA SCIENCE  
-> **Course Faculty:** `[Faculty name]`
+> **Course Faculty:** DR.SUNDARAMURTHY.
 
 | No. | Name of the Student | Register Number | Contribution |
 | :-: | :--- | :--- | :--- |
